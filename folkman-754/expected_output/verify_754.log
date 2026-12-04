@@ -1,0 +1,60 @@
+=== Folkman F_e(3,3;4) certificate verifier (independent, exact) ===
+certificate: certificates/cert_Z763_deg148.txt
+n = 763, |S| = 148, m = |S+| = 74, h = 2^-1 mod n = 382, multipliers = [8, 762], lambda = -32134117/2500000 = -12.85364680
+C1 (K4-free): PASS
+C2 (weights well defined, complete): PASS
+edge classes = 74, triangle classes = 481 (0 of size n/3), N = 56462, t = 367003
+SG = 2289/200000, SW = 45875375763/125000 = 367003.006104
+trig: working scale 10^-80, output denominator 10^32, proven delta = 5.000E-33 <= 1e-30; sanity: max|c^2+s^2-1| = 1.32E-32, max addition-formula defect = 1.42E-32 (0.19 s)
+eta = 23489423/500000 * 2 * 1e-30 = 0.000000000000000000000000000093957692   (test matrices: Bt_j - (lambda+eta) I)
+common denominator D = 5000000 * 10^32
+C3: checking 40 blocks (one per orbit of <multipliers,-1> on Z_n), threads = 4
+block j=3: PASS (all 74 leading minors > 0; last minor has 2938 digits); float min eig = -12.76154881; 5.73 s
+block j=1: PASS (all 74 leading minors > 0; last minor has 2933 digits); float min eig = -12.85364426; 5.79 s
+block j=0: PASS (all 74 leading minors > 0; last minor has 2897 digits); float min eig = -12.85364579; 5.82 s
+block j=2: PASS (all 74 leading minors > 0; last minor has 2937 digits); float min eig = -12.81471746; 5.95 s
+block j=5: PASS (all 74 leading minors > 0; last minor has 2938 digits); float min eig = -12.71434757; 4.11 s
+block j=4: PASS (all 74 leading minors > 0; last minor has 2937 digits); float min eig = -12.83009847; 4.30 s
+block j=7: PASS (all 74 leading minors > 0; last minor has 2934 digits); float min eig = -12.85364382; 4.11 s
+block j=6: PASS (all 74 leading minors > 0; last minor has 2938 digits); float min eig = -12.80867261; 4.25 s
+block j=9: PASS (all 74 leading minors > 0; last minor has 2933 digits); float min eig = -12.85364430; 3.71 s
+block j=13: PASS (all 74 leading minors > 0; last minor has 2938 digits); float min eig = -12.57118292; 3.67 s
+block j=11: PASS (all 74 leading minors > 0; last minor has 2938 digits); float min eig = -12.48369673; 3.74 s
+block j=14: PASS (all 74 leading minors > 0; last minor has 2934 digits); float min eig = -12.85364366; 3.78 s
+block j=15: PASS (all 74 leading minors > 0; last minor has 2933 digits); float min eig = -12.85364381; 3.88 s
+block j=21: PASS (all 74 leading minors > 0; last minor has 2933 digits); float min eig = -12.85364454; 3.69 s
+block j=18: PASS (all 74 leading minors > 0; last minor has 2933 digits); float min eig = -12.85364379; 3.87 s
+block j=17: PASS (all 74 leading minors > 0; last minor has 2938 digits); float min eig = -12.59957034; 3.90 s
+block j=22: PASS (all 74 leading minors > 0; last minor has 2938 digits); float min eig = -12.58991338; 3.75 s
+block j=23: PASS (all 74 leading minors > 0; last minor has 2939 digits); float min eig = -12.18410471; 3.74 s
+block j=27: PASS (all 74 leading minors > 0; last minor has 2939 digits); float min eig = -12.19564104; 3.76 s
+block j=26: PASS (all 74 leading minors > 0; last minor has 2938 digits); float min eig = -12.56098699; 3.80 s
+block j=28: PASS (all 74 leading minors > 0; last minor has 2934 digits); float min eig = -12.85364377; 3.91 s
+block j=29: PASS (all 74 leading minors > 0; last minor has 2938 digits); float min eig = -12.73147490; 3.89 s
+block j=31: PASS (all 74 leading minors > 0; last minor has 2939 digits); float min eig = -11.65418545; 3.93 s
+block j=33: PASS (all 74 leading minors > 0; last minor has 2938 digits); float min eig = -12.66549851; 4.03 s
+block j=34: PASS (all 74 leading minors > 0; last minor has 2938 digits); float min eig = -12.59569516; 3.86 s
+block j=35: PASS (all 74 leading minors > 0; last minor has 2933 digits); float min eig = -12.85364441; 3.93 s
+block j=44: PASS (all 74 leading minors > 0; last minor has 2938 digits); float min eig = -12.44807202; 3.67 s
+block j=42: PASS (all 74 leading minors > 0; last minor has 2933 digits); float min eig = -12.85364483; 3.81 s
+block j=45: PASS (all 74 leading minors > 0; last minor has 2939 digits); float min eig = -12.27139308; 3.44 s
+block j=52: PASS (all 74 leading minors > 0; last minor has 2938 digits); float min eig = -12.46105194; 3.34 s
+block j=51: PASS (all 74 leading minors > 0; last minor has 2937 digits); float min eig = -12.83087599; 3.45 s
+block j=53: PASS (all 74 leading minors > 0; last minor has 2933 digits); float min eig = -12.85364457; 3.46 s
+block j=63: PASS (all 74 leading minors > 0; last minor has 2938 digits); float min eig = -12.33189878; 4.01 s
+block j=62: PASS (all 74 leading minors > 0; last minor has 2939 digits); float min eig = -11.87191236; 4.02 s
+block j=77: PASS (all 74 leading minors > 0; last minor has 2938 digits); float min eig = -12.30752806; 4.06 s
+block j=109: PASS (all 74 leading minors > 0; last minor has 2938 digits); float min eig = -12.58221950; 4.11 s
+block j=126: PASS (all 74 leading minors > 0; last minor has 2938 digits); float min eig = -12.44981280; 3.80 s
+block j=124: PASS (all 74 leading minors > 0; last minor has 2939 digits); float min eig = -11.58393861; 3.85 s
+block j=218: PASS (all 74 leading minors > 0; last minor has 2938 digits); float min eig = -12.38030278; 3.77 s
+block j=327: PASS (all 74 leading minors > 0; last minor has 2939 digits); float min eig = -11.73354777; 3.82 s
+C3 summary: 40/40 blocks PASS; per-block time avg 4.04 s, max 5.95 s; float estimate of global min eigenvalue = -12.85364579 (j=0)
+C4: SG - N*lambda = 3628713085333/5000000 = 725742.617067  <  2*SW = 45875375763/62500 = 734006.012208 ?  true;  SW > 0 ? true  -> PASS
+total time 41.08 s
+full graph: C1-C4 all hold.
+induced: explicit enumeration 56462 edges, 367003 triangles; cross-check D = {} vs (N, SG, SW): MATCH
+deleted D = [0, 2, 4, 243, 245, 281, 486, 522, 524] (|D| = 9), n' = 754
+N' = 55155, SG' = 4446559/250000 = 17.786236, SW' = 177259227967/500000 = 354518.455934
+C4': SG' - N'*lambda = 70896067549/100000 = 708960.675490  <  2*SW' = 177259227967/250000 = 709036.911868 ?  true;  SW' > 0 ? true; slack 2SW'-SG'+N'lambda = 76.236378  -> PASS (0.20 s)
+CERTIFICATE VALID: F_e(3,3;4) <= 754 (induced subgraph, deleted = [0, 2, 4, 243, 245, 281, 486, 522, 524])
